@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Dr. Merina Aruja
+# Dr. Merina Aruja
 
 ### Assistant Professor (Senior) | Mathematics Researcher | Quantum Computing Enthusiast
 
